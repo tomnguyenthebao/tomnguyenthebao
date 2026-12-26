@@ -10,8 +10,8 @@ and Roblox animation pipelines. I measure what my setups do instead of guessing.
   Cloudflare Worker licence server, Paddle billing. Launched 1.0 in November 2026. [kiritsujournal.com](https://kiritsujournal.com)
 
 **Claude Code tooling**
-- **[claude-code-setup](https://github.com/tomnguyenthebao/claude-code-setup)**: my full setup. Opus plans, haiku/sonnet
-  subagents do the legwork, hooks cap context. Median context -26%, correction rate halved.
+- **[claude-code-setup](https://github.com/tomnguyenthebao/claude-code-setup)**: the system I use to run AI like a small team.
+  Opus plans, haiku/sonnet subagents do the legwork, hooks enforce the limits, and skills cover the work from questions to release. Median context -26%, correction rate halved.
 - **[delegation-guard](https://github.com/tomnguyenthebao/delegation-guard)**: plugin that routes grunt work to cheap subagents
   and enforces it on big tasks. Works with any MCP server.
 - **[claude-optimize](https://github.com/tomnguyenthebao/claude-optimize)**: skill that audits a Claude Code setup for token use
